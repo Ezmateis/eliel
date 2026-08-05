@@ -1,4 +1,4 @@
-package com.bn.funcionario;
+package com.bn.funcionario.Model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

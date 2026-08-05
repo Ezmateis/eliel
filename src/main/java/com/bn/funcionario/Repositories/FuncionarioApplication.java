@@ -1,4 +1,4 @@
-package com.bn.funcionario;
+package com.bn.funcionario.Repositories;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
