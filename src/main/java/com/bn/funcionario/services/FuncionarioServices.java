@@ -1,10 +1,7 @@
-package com.bn.funcionario.Repositories;
+package com.bn.funcionario.services;
 
 import com.bn.funcionario.Model.FuncionarioModel;
-import com.bn.funcionario.Model.FuncionarioModel;
-import com.bn.funcionario.services.FuncionarioRepositories;
-import com.bn.funcionario.services.FuncionarioRepositories;
-import org.springframework.beans.factory.annotation.Autowire;
+import com.bn.funcionario.Repositories.FuncionarioRepositories;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

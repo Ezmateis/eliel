@@ -1,4 +1,4 @@
-package com.bn.funcionario.services;
+package com.bn.funcionario.Repositories;
 
 
 import com.bn.funcionario.Model.FuncionarioModel;
